@@ -1,4 +1,4 @@
-# 🌐 `ipatel` — IP Enrichment Library & CLI
+# 🌐 `ipatel` — IP Enrichment Library & CLI - 60k+ Downloads
 
 ## 🔍 What is `ipatel`?
 
